@@ -61,7 +61,7 @@ Publish
 Note: if rebasing results in conflicts, it's wiser to use merge instead.
 
 ## When you need feedback or your work on the branch is finished, open a pull request on github
-Hop to github and [create a pull request](https://help.github.com/articles/using-pull-requests)
+How to github and [create a pull request](https://help.github.com/articles/using-pull-requests)
 
 ## Delete branch
 You can delete your local branch with:
