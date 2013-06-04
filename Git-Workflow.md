@@ -50,7 +50,7 @@ Make sure you are on your feature branch:
 
     git checkout my_new_feature
 
-Rebase your branch with master ([Read about rebasing here](http://git-scm.com/book/en/Git-Branching-Rebasing)
+Rebase your branch with master ([Read about rebasing here](http://git-scm.com/book/en/Git-Branching-Rebasing))
 
     git rebase master
 
