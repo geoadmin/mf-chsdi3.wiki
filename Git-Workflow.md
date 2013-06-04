@@ -7,6 +7,9 @@
 3. We use [*pull requests*](https://help.github.com/articles/using-pull-requests) to get changes from feature branches into master. Pull requests are created on github.com.
 4. A pull request is reviewed by a team member of the other camp (c2c <-> swisstopo/dev <-> swisstopo/data) to distribute code knowledge.
 
+# One time preparation
+1. Clone repository: git clone git@github.com:geoadmin/mf-chsdi3.git
+
 # Your daily working routing
 ## Create new branch
 To start a new feature branch (make sure you are on master with git checkout master). You can name it whatever you like:
