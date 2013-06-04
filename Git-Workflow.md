@@ -8,7 +8,7 @@
 4. A pull request is reviewed by a team member of the other camp (c2c <-> swisstopo/dev <-> swisstopo/data) to distribute code knowledge.
 
 # One time preparation
-1. Clone repository
+Clone repository:
 
     git clone git@github.com:geoadmin/mf-chsdi3.git
 
