@@ -1,5 +1,4 @@
-
-## Apache2 config as 17.06.2014
+Apache2 config as 17.06.2014
 
     $ sudo apache2ctl -V
     Server version: Apache/2.2.22 (Debian)
