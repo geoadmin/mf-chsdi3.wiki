@@ -49,5 +49,6 @@ wsgi.conf/mapproxy.conf in each vhosts:
         WSGIApplicationGroup %{GLOBAL}
     </Location>
 
+We may try to play with different values of `processes` and `threads`. Note, if we want to continue to use the interractive debugger within the debug toolbar, we have to *omit* the directive `processes=1` (setting to `processes=1` switch to _wsgi.multiprocess_)
 
 See http://code.google.com/p/modwsgi/wiki/ConfigurationDirectives#WSGIDaemonProcess
