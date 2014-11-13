@@ -19,6 +19,10 @@ Mapfish doc v2
 
 http://www.mapfish.org/doc/print/
 
+YAML
+
+http://www.yaml.org/
+
 Mapfish printmodule wiki v1 (outdated)
 
 http://trac.mapfish.org/trac/mapfish/wiki/PrintModuleDoc
