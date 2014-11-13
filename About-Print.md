@@ -9,6 +9,7 @@ The print engine used on mf-chsidi3 is mapfish print v2. The current developing 
 
 ### Current Settings
 Settings for print are defined in 
+
 https://github.com/geoadmin/mf-chsdi3/blob/master/print/config.yaml
 
 
