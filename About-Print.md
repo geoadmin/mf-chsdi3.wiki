@@ -12,7 +12,7 @@ https://github.com/geoadmin/mf-chsdi3/blob/master/print/config.yaml
 `$ ./buildout/bin/buildout -c buildout_<user>.cfg install print-config print-war`
 
 ## Status and Restart for frozen java servlet
-/!\ Only by Super User
+/!\ Only by Super User /!\ 
 
 `$ sudo /etc/init.d/tomcat-tomcat1 status`
 
