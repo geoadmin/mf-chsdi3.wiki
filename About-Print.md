@@ -5,13 +5,19 @@ The print engine used on mf-chsidi3 is mapfish print v2. The current developing 
 1. 
 
 # Implementation
-## Create sitemaps containing permalinks
-
-### Current Settings
+## Current Settings
 Settings for print are defined in 
 
 https://github.com/geoadmin/mf-chsdi3/blob/master/print/config.yaml
 
+## Rebuilding your server config
+
+`./buildout/bin/buildout -c buildout_<user>.cfg install print-config print-war`
+
+## Status and Restart for frozen java servlet
+
+`$ sudo /etc/init.d/tomcat-tomcat1 status`
+`$ sudo /etc/init.d/tomcat-tomcat1 restart`
 
 # References
 
