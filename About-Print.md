@@ -1,9 +1,6 @@
 # Introduction
 The print engine used on mf-chsidi3 is mapfish print v2. The current developing version is v3
 
-# Principles
-1. 
-
 # Implementation
 ## Current Settings
 Settings for print are defined in 
