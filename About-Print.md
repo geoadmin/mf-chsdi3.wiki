@@ -14,6 +14,7 @@ https://github.com/geoadmin/mf-chsdi3/blob/master/print/config.yaml
 ## Status and Restart for frozen java servlet
 
 `$ sudo /etc/init.d/tomcat-tomcat1 status`
+
 `$ sudo /etc/init.d/tomcat-tomcat1 restart`
 
 # References
