@@ -9,7 +9,7 @@ https://github.com/geoadmin/mf-chsdi3/blob/master/print/config.yaml
 
 ## Rebuilding your server config
 
-`./buildout/bin/buildout -c buildout_<user>.cfg install print-config print-war`
+`$ ./buildout/bin/buildout -c buildout_<user>.cfg install print-config print-war`
 
 ## Status and Restart for frozen java servlet
 
