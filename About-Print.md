@@ -1,5 +1,5 @@
 # Introduction
-The print engine used on mf-chsidi3 is mapfish print v2. The current developing version is v3
+The print engine used on mf-chsdi3 is mapfish print v2. The current developing version is v3
 
 # Implementation
 ## Current Settings
