@@ -1,0 +1,45 @@
+
+For the docker/eu-central-1/python3 migration, and in the aftermath
+
+
+## Migration
+
+
+* [ ] Replace dev, int and prod.env thought local.env (other vars are set by docker-compose and k8s)
+* [ ] Keep docker-compose.yaml or use only docker run? If no, templates generation cleanup
+
+* [ ] Secrets: pgpass and pgsuer, opentrans_api_key in gopass/summon
+* [ ] Port cleanup SERVER_PORT vs APACHE_PORT
+* [ ] Various log handler in the Pylons settings files: still make sense?
+* [ ] Python test files (nose) still using development.ini (hardcoded). Achtung, these tests and files are still used in python2
+* [ ] For now using tests from `Makefile` in the CI, we should use at some point `Makefile.frankfurt` when a all test passe
+* [ ] Dockerfile optimisation (size, layers)
+* [ ] Docker file must use Makefile.frankfurt
+* [ ] .git in dockerignore (1.1 GB of history) and git hash version stuff (how to get git hashes in docker when ther is no git repository anymore)
+* [ ] Fix the failing tests in `Makefile.frankfurt`
+* [ ] Check for resources in Frankfurt (S3, etc.??)
+* [ ] Docker image tag ?
+* [ ] This VERSION variable in docker-entrypoint.sh ??
+* [ ] potomo and translate, needed, in github?
+
+### Check for production
+
+
+* [ ] heck logging in Kibana
+* [ ] JSON logs
+* [ ] Load tests
+* [ ] Performance tests
+* [ ] Monitoring
+
+
+## Cleanup
+
+
+Once Frankfurt is in production
+
+* [ ] Upgrade python libraries once support for py2 is dead
+* [ ] Use pipenv, yapf, pipfile, etc.
+* [ ] Upgrade python3 version (currently 3.7). Both for local and within docker image
+* [ ] remove the guard- target
+* [ ] split python libraries into runtime and develop (was the case in py2)
+* [ ] Rename Makefile.frankfurt
