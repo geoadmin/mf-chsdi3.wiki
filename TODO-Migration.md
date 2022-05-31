@@ -10,8 +10,8 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 
 * [ ] Secrets: pgpass and pgsuer, opentrans_api_key in gopass/summon
 * [ ] Port cleanup SERVER_PORT vs APACHE_PORT
-* [ ] Various log handler in the Pylons settings files: still make sense?
-* [ ] Python test files (nose) still using development.ini (hardcoded). Achtung, these tests and files are still used in python2
+* [ ] Various log handler in the Pylons settings (`base.ini`, `local.ini`, etc) files: still make sense?
+* [ ] Python test files (nose) still using development.ini (hardcoded). **Achtung**, these tests and files are still used in python2
 * [ ] For now using tests from `Makefile` in the CI, we should use at some point `Makefile.frankfurt` when a all test passe
 * [ ] Dockerfile optimisation (size, layers)
 * [x] Docker file must use Makefile.frankfurt
