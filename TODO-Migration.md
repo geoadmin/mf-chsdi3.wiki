@@ -5,7 +5,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 ## Migration
 
 
-* [x] Replace dev, int and prod.env thought local.env (other vars are set by docker-compose and k8s) (https://github.com/geoadmin/mf-chsdi3/pull/3896)
+* [x] Replace dev, int and prod.env thought local.env (other vars are set by docker-compose and k8s) (#3896)
 * [ ] Keep docker-compose.yaml or use only docker run? If no, templates generation cleanup
 * [x] Remove the proxy stuff in the apache conf (no proxy, the app is served though `mod_wsgi`apache module) (#3897 )
 * [ ] Secrets: pgpass and pgsuer, opentrans_api_key in gopass/summon
