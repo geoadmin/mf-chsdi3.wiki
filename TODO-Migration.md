@@ -21,6 +21,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] Docker image tag ?
 * [ ] This VERSION variable in docker-entrypoint.sh ??
 * [ ] potomo and translate, needed, in github?
+* [ ] IIPIMAGE was was that?
 
 ### Check for production
 
