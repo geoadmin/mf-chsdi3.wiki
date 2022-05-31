@@ -24,6 +24,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] IIPIMAGE was was that?
 * [ ] Compiling CSS (for doc): installing node
 * [ ] Statics files (doc, rss)
+* [ ] Legend? Still used?
 
 ### Check for production
 
