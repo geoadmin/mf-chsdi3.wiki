@@ -25,8 +25,8 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 ### Check for production
 
 
-* [ ] heck logging in Kibana
-* [ ] JSON logs
+* [ ] Check logging in Kibana
+* [ ] JSON logs (or later)
 * [ ] Load tests
 * [ ] Performance tests
 * [ ] Monitoring
@@ -38,8 +38,8 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 Once Frankfurt is in production
 
 * [ ] Upgrade python libraries once support for py2 is dead
-* [ ] Use pipenv, yapf, pipfile, etc.
-* [ ] Upgrade python3 version (currently 3.7). Both for local and within docker image
+* [ ] Use `pipenv`, `yapf`, `pipfile`, etc.
+* [ ] Upgrade python3 version (currently 3.7). Both for local development and within docker image
 * [ ] remove the guard- target
 * [ ] split python libraries into runtime and develop (was the case in py2)
 * [ ] Rename Makefile.frankfurt
