@@ -4,4 +4,4 @@
 
 [About Print](https://github.com/geoadmin/mf-chsdi3/wiki/About-Print)
 
-[TOFO Migration Docker/Frankfurt](https://github.com/geoadmin/mf-chsdi3/wiki/TODO-Migration)
+[TODO Migration Docker/Frankfurt](https://github.com/geoadmin/mf-chsdi3/wiki/TODO-Migration)
