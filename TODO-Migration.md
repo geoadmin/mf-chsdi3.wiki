@@ -22,6 +22,8 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] This VERSION variable in docker-entrypoint.sh ??
 * [ ] potomo and translate, needed, in github?
 * [ ] IIPIMAGE was was that?
+* [ ] Compiling CSS (for doc): installing node
+* [ ] Statics files (doc, rss)
 
 ### Check for production
 
