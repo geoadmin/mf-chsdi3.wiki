@@ -5,7 +5,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 ## Migration
 
 
-* [x] Replace dev, int and prod.env thought local.env (other vars are set by docker-compose and k8s)
+* [x] Replace dev, int and prod.env thought local.env (other vars are set by docker-compose and k8s) (https://github.com/geoadmin/mf-chsdi3/pull/3896)
 * [ ] Keep docker-compose.yaml or use only docker run? If no, templates generation cleanup
 * [x] Remove the proxy stuff in the apache conf (no proxy, the app is served though `mod_wsgi`apache module) (#3897 )
 * [ ] Secrets: pgpass and pgsuer, opentrans_api_key in gopass/summon
@@ -15,7 +15,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] For now using tests from `Makefile` in the CI, we should use at some point `Makefile.frankfurt` when a all test passe
 * [ ] Dockerfile optimisation (size, layers)
 * [x] Docker file must use Makefile.frankfurt
-* [x] .git in dockerignore (1.1 GB of history) and git hash version stuff (how to get git hashes in docker when ther is no git repository anymore)
+* [x] .git in dockerignore (1.1 GB of history) and git hash version stuff (how to get git hashes in docker when ther is no git repository anymore)(https://github.com/geoadmin/mf-chsdi3/pull/3900)
 * [ ] Fix the failing tests in `Makefile.frankfurt`
 * [ ] Check for resources in Frankfurt (S3, etc.??)
 * [ ] Docker image tag ?
