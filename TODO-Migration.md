@@ -7,7 +7,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 
 * [ ] Replace dev, int and prod.env thought local.env (other vars are set by docker-compose and k8s)
 * [ ] Keep docker-compose.yaml or use only docker run? If no, templates generation cleanup
-* [ ] Remove the proxy stuff in the apache conf (no proxy, the app is served though `mod_wsgi`apache module)
+* [x] Remove the proxy stuff in the apache conf (no proxy, the app is served though `mod_wsgi`apache module)
 * [ ] Secrets: pgpass and pgsuer, opentrans_api_key in gopass/summon
 * [ ] Port cleanup SERVER_PORT vs APACHE_PORT
 * [ ] Various log handler in the Pylons settings (`base.ini`, `local.ini`, etc) files: still make sense?
