@@ -14,7 +14,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] Python test files (nose) still using development.ini (hardcoded). Achtung, these tests and files are still used in python2
 * [ ] For now using tests from `Makefile` in the CI, we should use at some point `Makefile.frankfurt` when a all test passe
 * [ ] Dockerfile optimisation (size, layers)
-* [ ] Docker file must use Makefile.frankfurt
+* [x] Docker file must use Makefile.frankfurt
 * [ ] .git in dockerignore (1.1 GB of history) and git hash version stuff (how to get git hashes in docker when ther is no git repository anymore)
 * [ ] Fix the failing tests in `Makefile.frankfurt`
 * [ ] Check for resources in Frankfurt (S3, etc.??)
