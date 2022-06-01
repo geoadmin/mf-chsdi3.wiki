@@ -20,7 +20,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] Check for resources in Frankfurt (S3, etc.??)
 * [ ] Docker image tag ?
 * [ ] This VERSION variable in docker-entrypoint.sh ??
-* [ ] potomo and translate, needed, in github? YES
+* [ ] potomo and translate, needed, in github? (#3901)
 * [ ] IIPIMAGE was was that?
 * [ ] Compiling CSS (for doc): installing node
 * [ ] Statics files (doc, rss)
