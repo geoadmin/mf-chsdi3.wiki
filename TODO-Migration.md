@@ -72,6 +72,8 @@ https://sys-api3.dev.bgdi.ch/rest/services/api/SearchServer?features=ch.bfs.geba
 
 ## Cleanup
 
+* [ ] Remove https://github.com/geoadmin/mf-chsdi3/blob/master/tests/e2e/test_varnish.py (no mapproxy anymore)
+
 
 Once Frankfurt is in production
 
