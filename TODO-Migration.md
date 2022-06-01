@@ -23,7 +23,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [x] potomo and translate, needed, in github? (#3901)
 * [ ] IIPIMAGE was was that?
 * [ ] Compiling CSS (for doc): installing node
-* [ ] Statics files (doc, rss)
+* [x] Statics files (doc, rss) (#3904)
 * [ ] Legend? Still used?
 * [ ] Write e2e tests
 
