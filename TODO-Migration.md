@@ -28,28 +28,28 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] Write e2e tests
 
 ### Failing tests
-test_identify_bbox_offset (tests.integration.test_identify_service.TestIdentifyService) ... ERROR
-test_identify_one_timeinstant_several_layers (tests.integration.test_identify_service.TestIdentifyService) ... ERROR
-test_identify_several_timeinstants (tests.integration.test_identify_service.TestIdentifyService) ... ERROR
-test_feature_grid_valid_feature (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_htmlpopup_invalid_id_format (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_htmlpopup_time (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_htmlpopup_valid (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_htmlpopup_valid_lv95 (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_htmlpopup_valid_topic_all (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_htmlpopup_valid_with_callback (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_htmlpopup_with_iframeservice (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_iframehtmlpopup (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_none_layer (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_searchField_error (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_searchField_none (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_several_features (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_several_features_geojson (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_two_layer (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_unsupported_srid (tests.integration.test_features_service.TestFeaturesView) ... ERROR
-test_validate_wmtscapabilities (tests.integration.test_wmtscapabilities.TestWmtsCapabilitiesView) ... ERROR
-test_wrong_epsg_wmtscapabilities (tests.integration.test_wmtscapabilities.TestWmtsCapabilitiesView) ... ERROR
-test_wrong_map_wmtscapabilities (tests.integration.test_wmtscapabilities.TestWmtsCapabilitiesView) ... ERROR
+`test_identify_bbox_offset (tests.integration.test_identify_service.TestIdentifyService) ... ERROR`
+`test_identify_one_timeinstant_several_layers (tests.integration.test_identify_service.TestIdentifyService) ... ERROR`
+`test_identify_several_timeinstants (tests.integration.test_identify_service.TestIdentifyService) ... ERROR`
+`test_feature_grid_valid_feature (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_htmlpopup_invalid_id_format (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_htmlpopup_time (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_htmlpopup_valid (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_htmlpopup_valid_lv95 (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_htmlpopup_valid_topic_all (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_htmlpopup_valid_with_callback (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_htmlpopup_with_iframeservice (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_iframehtmlpopup (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_none_layer (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_searchField_error (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_searchField_none (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_several_features (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_several_features_geojson (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_two_layer (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_unsupported_srid (tests.integration.test_features_service.TestFeaturesView) ... ERROR`
+`test_validate_wmtscapabilities (tests.integration.test_wmtscapabilities.TestWmtsCapabilitiesView) ... ERROR`
+`test_wrong_epsg_wmtscapabilities (tests.integration.test_wmtscapabilities.TestWmtsCapabilitiesView) ... ERROR`
+`test_wrong_map_wmtscapabilities (tests.integration.test_wmtscapabilities.TestWmtsCapabilitiesView) ... ERROR`
 
 
 
