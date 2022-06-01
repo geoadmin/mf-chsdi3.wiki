@@ -13,7 +13,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] Various log handler in the Pylons settings (`base.ini`, `local.ini`, etc) files: still make sense?
 * [ ] Python test files (nose) still using development.ini (hardcoded). **Achtung**, these tests and files are still used in python2
 * [ ] For now using tests from `Makefile` in the CI, we should use at some point `Makefile.frankfurt` when a all test passe
-* [ ] Dockerfile optimisation (size, layers)
+* [ ] Dockerfile optimisation (layers, caching, etc)
 * [x] Docker file must use Makefile.frankfurt
 * [x] .git in dockerignore (1.1 GB of history) and git hash version stuff (how to get git hashes in docker when ther is no git repository anymore)(https://github.com/geoadmin/mf-chsdi3/pull/3900)
 * [ ] Fix the failing tests in `Makefile.frankfurt`
