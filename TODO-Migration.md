@@ -19,8 +19,8 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] Fix the failing tests in `Makefile.frankfurt`
 * [ ] Check for resources in Frankfurt (S3, etc.??)
 * [ ] Docker image tag ?
-* [x] This VERSION, DEPLOY_TARGET variable in docker-entrypoint.sh ??
-* [ ] potomo and translate, needed, in github? (#3901)
+* [x] This VERSION, DEPLOY_TARGET variable in docker-entrypoint.sh ?? (#3903, #)
+* [x] potomo and translate, needed, in github? (#3901)
 * [ ] IIPIMAGE was was that?
 * [ ] Compiling CSS (for doc): installing node
 * [ ] Statics files (doc, rss)
