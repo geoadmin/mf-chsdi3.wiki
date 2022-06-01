@@ -28,6 +28,13 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] Write e2e tests
 
 ### Failing tests
+
+https://sys-api3.dev.bgdi.ch/rest/services/api/MapServer/ch.bafu.nabelstationen/legend
+https://sys-api3.dev.bgdi.ch/rest/services/api/MapServer?searchText=wasser
+https://sys-api3.dev.bgdi.ch/rest/services/api/MapServer/ch.bafu.nabelstationen/RIG/htmlPopup
+https://sys-api3.dev.bgdi.ch/rest/services/api/SearchServer?features=ch.bfs.gebaeude_wohnungs_register&type=featuresearch&searchText=isabelle
+
+
 `test_identify_bbox_offset (tests.integration.test_identify_service.TestIdentifyService) ... ERROR`
 `test_identify_one_timeinstant_several_layers (tests.integration.test_identify_service.TestIdentifyService) ... ERROR`
 `test_identify_several_timeinstants (tests.integration.test_identify_service.TestIdentifyService) ... ERROR`
