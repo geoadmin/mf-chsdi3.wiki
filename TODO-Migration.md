@@ -22,7 +22,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [x] This VERSION, DEPLOY_TARGET variable in docker-entrypoint.sh ?? (#3903, #)
 * [x] potomo and translate, needed, in github? (#3901)
 * [ ] IIPIMAGE was was that?
-* [ ] Compiling CSS (for doc): installing node
+* [x] Compiling CSS (for doc): installing node (#3908)
 * [x] Statics files (doc, rss) (#3904)
 * [ ] Legend? Still used?
 * [ ] Write e2e tests
