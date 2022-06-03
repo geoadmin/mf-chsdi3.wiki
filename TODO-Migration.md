@@ -24,7 +24,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] IIPIMAGE was was that?
 * [x] Compiling CSS (for doc): installing node (#3908)
 * [x] Statics files (doc, rss) (#3904)
-* [ ] `make legends`? Still used?
+* [x] `make legends`? Still used? (#3912)
 * [ ] Write e2e tests
 
 ### Failing tests
