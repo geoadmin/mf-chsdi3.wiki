@@ -21,7 +21,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] Docker image tag ?
 * [x] This VERSION, DEPLOY_TARGET variable in docker-entrypoint.sh ?? (#3903, #)
 * [x] potomo and translate, needed, in github? (#3901)
-* [ ] IIPIMAGE was was that?
+* [ ] IIPIMAGE was was that? -> ltclm was a predecessor of statified images in s3 aerialimages, failed poc not used anymore
 * [x] Compiling CSS (for doc): installing node (#3908)
 * [x] Statics files (doc, rss) (#3904)
 * [x] `make legends`? Still used? (#3912)
