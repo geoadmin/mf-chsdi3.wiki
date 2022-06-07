@@ -8,8 +8,11 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [x] Replace dev, int and prod.env thought local.env (other vars are set by docker-compose and k8s) (#3896)
 * [x] Keep docker-compose.yaml or use only docker run? If no, templates generation cleanup (#3905)
 * [x] Remove the proxy stuff in the apache conf (no proxy, the app is served though `mod_wsgi`apache module) (#3897 )
-* [ ] Secrets: pgpass and pgsuer, opentrans_api_key in gopass/summon
-* [ ] Port cleanup SERVER_PORT vs APACHE_PORT
+* [ ] Secrets: pgpass and pgsuer, opentrans_api_key in gopass/summon (https://jira.swisstopo.ch/browse/BGDIINF_SB-2414)
+* [ ] Port cleanup SERVER_PORT vs APACHE_PORT (https://jira.swisstopo.ch/browse/BGDIINF_SB-2415)
+* [ ] Use `requirements_py3.txt` to install dependencies within the docker image, instead of `make setup` (https://jira.swisstopo.ch/browse/BGDIINF_SB-2416)
+* [ ] Probably `environ` Makefile.frankfurt target can be deleted, as envsubst in `docker-entrypoint.sh` will generate the .ini and the .conf files. For locally running `make dockerrun`, `.env.local` can be used. In k8s the env vars will be set per staging. The generation of .ini and .conf files in `docker-entrypoint.sh` could need a clean-up. (https://jira.swisstopo.ch/browse/BGDIINF_SB-2417)
+* [ ] Clean-up the env var list in `.env.default` and set the according list of env vars per staging in the k8s repository (https://jira.swisstopo.ch/browse/BGDIINF_SB-2418)
 * [ ] Various log handler in the Pylons settings (`base.ini`, `local.ini`, etc) files: still make sense?
 * [ ] Python test files (nose) still using development.ini (hardcoded). **Achtung**, these tests and files are still used in python2
 * [ ] For now using tests from `Makefile` in the CI, we should use at some point `Makefile.frankfurt` when a all test passe
