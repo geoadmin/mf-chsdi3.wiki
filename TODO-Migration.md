@@ -28,6 +28,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [x] Compiling CSS (for doc): installing node (#3908)
 * [x] Statics files (doc, rss) (#3904)
 * [x] `make legends`? Still used? (#3912)
+* [ ] Cleanup/clarify `app_version` and `VERSION` (use `GIT_HASH`? What is it for?)
 
 
 ### Failing tests
