@@ -20,7 +20,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [x] Docker file must use Makefile.frankfurt
 * [x] .git in dockerignore (1.1 GB of history) and git hash version stuff (how to get git hashes in docker when ther is no git repository anymore)(https://github.com/geoadmin/mf-chsdi3/pull/3900)
 * [ ] Fix the failing tests in `Makefile.frankfurt`
-* [ ] Check for resources in Frankfurt (S3, etc.??)
+* [ ] Check for resources in Frankfurt (S3, `pg-replica`). Wait for now, as the DB is not very much in sync (failing tests)
 * [ ] Docker image tag ?
 * [x] This VERSION, DEPLOY_TARGET variable in docker-entrypoint.sh ?? (#3903, #)
 * [x] potomo and translate, needed, in github? (#3901)
@@ -28,7 +28,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [x] Compiling CSS (for doc): installing node (#3908)
 * [x] Statics files (doc, rss) (#3904)
 * [x] `make legends`? Still used? (#3912)
-* [ ] Write e2e tests
+
 
 ### Failing tests
 
@@ -75,8 +75,8 @@ https://sys-api3.dev.bgdi.ch/rest/services/api/SearchServer?features=ch.bfs.geba
 
 ## Cleanup
 
+* [ ] Write e2e tests
 * [ ] Remove https://github.com/geoadmin/mf-chsdi3/blob/master/tests/e2e/test_varnish.py (no mapproxy anymore)
-
 
 Once Frankfurt is in production
 
