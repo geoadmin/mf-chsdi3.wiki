@@ -14,21 +14,21 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] Check, which envsubsts are needed in `docker-entrypoint.sh` and the `environ` target of `Makefile.frankfurt`. Could some be cleaned-up? (https://jira.swisstopo.ch/browse/BGDIINF_SB-2417)
 * [ ] Clean-up the env var list in `.env.default` and set the according list of env vars per staging in the k8s repository (https://jira.swisstopo.ch/browse/BGDIINF_SB-2418)
 * [ ] Various log handler in the Pylons settings (`base.ini`, `local.ini`, etc) files: still make sense?
-* [ ] Python test files (nose) still using development.ini (hardcoded). **Achtung**, these tests and files are still used in python2
-* [ ] For now using tests from `Makefile` in the CI, we should use at some point `Makefile.frankfurt` when a all test passe
-* [ ] Dockerfile optimisation (layers, caching, etc)
+* [ ] Python test files (nose) still using development.ini (hardcoded). (https://jira.swisstopo.ch/browse/BGDIINF_SB-2428)
+* [ ] For now using tests from `Makefile` in the CI, we should use at some point `Makefile.frankfurt` when a all test passe (https://jira.swisstopo.ch/browse/BGDIINF_SB-2427)
+* [ ] Dockerfile optimisation (layers, caching, etc) (https://jira.swisstopo.ch/browse/BGDIINF_SB-2426)
 * [x] Docker file must use Makefile.frankfurt
 * [x] .git in dockerignore (1.1 GB of history) and git hash version stuff (how to get git hashes in docker when ther is no git repository anymore)(https://github.com/geoadmin/mf-chsdi3/pull/3900)
-* [ ] Fix the failing tests in `Makefile.frankfurt`
+* [ ] Fix the failing tests in `Makefile.frankfurt` (https://jira.swisstopo.ch/browse/BGDIINF_SB-2425)
 * [ ] Check for resources in Frankfurt (S3, `pg-replica`). Wait for now, as the DB is not very much in sync (failing tests)
-* [ ] Docker image tag for local build (`make dockerbuild dockerrun`)? Not getting the images from the ECR
+* [ ] Docker image tag for local build (`make dockerbuild dockerrun`)? Not getting the images from the ECR (https://jira.swisstopo.ch/browse/BGDIINF_SB-2424)
 * [x] This VERSION, DEPLOY_TARGET variable in docker-entrypoint.sh ?? (#3903, #)
 * [x] potomo and translate, needed, in github? (#3901)
 * [x] IIPIMAGE was was that? -> ltclm was a predecessor of statified images in s3 aerialimages, failed poc not used anymore
 * [x] Compiling CSS (for doc): installing node (#3908)
 * [x] Statics files (doc, rss) (#3904)
 * [x] `make legends`? Still used? (#3912)
-* [ ] Cleanup/clarify `app_version` and `VERSION` (use `GIT_HASH`? What is it for?)
+* [ ] Cleanup/clarify `app_version` and `VERSION` (use `GIT_HASH`? What is it for?) (https://jira.swisstopo.ch/browse/BGDIINF_SB-2423)
 
 
 ### Failing tests
