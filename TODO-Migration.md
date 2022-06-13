@@ -4,7 +4,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 
 ## Migration
 
-* [ ] Local serving via `make -f Makefile.frankfurt serve` doesn't work (https://jira.swisstopo.ch/browse/BGDIINF_SB-2446)
+* [x] Local serving via `make -f Makefile.frankfurt serve` doesn't work (https://jira.swisstopo.ch/browse/BGDIINF_SB-2446)
 * [x] Replace dev, int and prod.env thought local.env (other vars are set by docker-compose and k8s) (#3896)
 * [x] Keep docker-compose.yaml or use only docker run? If no, templates generation cleanup (#3905)
 * [x] Remove the proxy stuff in the apache conf (no proxy, the app is served though `mod_wsgi`apache module) (#3897 )
