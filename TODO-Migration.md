@@ -11,7 +11,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [ ] Secrets: pgpass and pgsuer, opentrans_api_key in gopass/summon (https://jira.swisstopo.ch/browse/BGDIINF_SB-2414)
 * [ ] Port cleanup SERVER_PORT vs APACHE_PORT (https://jira.swisstopo.ch/browse/BGDIINF_SB-2415)
 * [x] Use `requirements_py3.txt` to install dependencies within the docker image, instead of `make setup` (https://jira.swisstopo.ch/browse/BGDIINF_SB-2416)  (#3917)
-* [ ] Check, which envsubsts are needed in `docker-entrypoint.sh` and the `environ` target of `Makefile.frankfurt`. Could some be cleaned-up? (https://jira.swisstopo.ch/browse/BGDIINF_SB-2417)
+* [x] Check, which envsubsts are needed in `docker-entrypoint.sh` and the `environ` target of `Makefile.frankfurt`. Could some be cleaned-up? (https://jira.swisstopo.ch/browse/BGDIINF_SB-2417)
 * [ ] Clean-up the env var list in `.env.default` and set the according list of env vars per staging in the k8s repository (https://jira.swisstopo.ch/browse/BGDIINF_SB-2418)
 * [ ] Various log handler in the Pylons settings (`base.ini`, `local.ini`, etc) files: still make sense?
 * [ ] Python test files (nose) still using development.ini (hardcoded). (https://jira.swisstopo.ch/browse/BGDIINF_SB-2428)
