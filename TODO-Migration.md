@@ -85,6 +85,7 @@ Once Frankfurt is in production
 * [ ] Upgrade python libraries once support for py2 is dead
 * [ ] For the docker image to be built quickier don't package the application with setup.cfg and setup.py. Note this can/should be done together with pipenv.
 * [ ] Use `pipenv`, `yapf`, `pipfile`, etc. (split python libraries into runtime and develop (was the case in py2))
+* [ ] Use nose2 instead of nosetests
 * [ ] Upgrade python3 version to 3.9 (currently 3.7). Both for local development and within docker image
 * [ ] remove the guard- target (ltshb: which guard target ? I would keep them)
 * [ ] Check if apache is still needed or can be removed/replaced by gunicorn, if not removed then cleanup and simplify the apache config
