@@ -9,7 +9,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [x] Keep docker-compose.yaml or use only docker run? If no, templates generation cleanup (#3905)
 * [x] Remove the proxy stuff in the apache conf (no proxy, the app is served though `mod_wsgi`apache module) (#3897 )
 * [ ] Secrets: pgpass and pgsuer, opentrans_api_key in gopass/summon (https://jira.swisstopo.ch/browse/BGDIINF_SB-2414)
-* [ ] Port cleanup SERVER_PORT vs APACHE_PORT (https://jira.swisstopo.ch/browse/BGDIINF_SB-2415)
+* [x] Port cleanup SERVER_PORT vs APACHE_PORT (https://jira.swisstopo.ch/browse/BGDIINF_SB-2415)
 * [x] Use `requirements_py3.txt` to install dependencies within the docker image, instead of `make setup` (https://jira.swisstopo.ch/browse/BGDIINF_SB-2416)  (#3917)
 * [x] Check, which envsubsts are needed in `docker-entrypoint.sh` and the `environ` target of `Makefile.frankfurt`. Could some be cleaned-up? (https://jira.swisstopo.ch/browse/BGDIINF_SB-2417)
 * [ ] Clean-up the env var list in `.env.default` and set the according list of env vars per staging in the k8s repository (https://jira.swisstopo.ch/browse/BGDIINF_SB-2418)
