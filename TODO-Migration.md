@@ -29,6 +29,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [x] Statics files (doc, rss) (#3904)
 * [x] `make legends`? Still used? (#3912)
 * [ ] Cleanup/clarify `app_version` and `VERSION` (use `GIT_HASH`? What is it for?) (https://jira.swisstopo.ch/browse/BGDIINF_SB-2423)
+* [ ] remove templates/info.json.mako (as static/info.json is being rendered differently)
 
 
 ### Failing tests
