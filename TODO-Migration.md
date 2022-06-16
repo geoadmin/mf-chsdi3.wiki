@@ -96,4 +96,4 @@ Once Frankfurt is in production
 * [ ] Check and cleanup docker user and permissions (start root process as geodata ?)
 * [ ] Rename Makefile.frankfurt
 * [ ] remove templates/info.json.mako (as static/info.json is being rendered differently)
-* [ ] remove python2 support from makos. F.ex. on kgs.mako, zeitreihe.mako, statistikwasserkraftanlagen.mako, lubis.mako, lubis_terra.mako, lubis_schraegaufnahme.mako (generall_ searching for `#python2/3`)
+* [ ] remove python2 support from makos. F.ex. on kgs.mako, zeitreihe.mako, statistikwasserkraftanlagen.mako, lubis.mako, lubis_terra.mako, lubis_schraegaufnahme.mako (generall searching for `#python2/3`)
