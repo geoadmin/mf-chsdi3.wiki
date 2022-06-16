@@ -81,7 +81,7 @@ https://sys-api3.dev.bgdi.ch/rest/services/api/SearchServer?features=ch.bfs.geba
 
 Once Frankfurt is in production
 
-* [ ] Remove all deployment scripts of Ireland.
+* [ ] Remove all deployment scripts of Ireland. (https://jira.swisstopo.ch/browse/BGDIINF_SB-2454)
 * [ ] Upgrade python libraries once support for py2 is dead
 * [ ] For the docker image to be built quickier don't package the application with setup.cfg and setup.py. Note this can/should be done together with pipenv.
 * [ ] Use `pipenv`, `yapf`, `pipfile`, etc. (split python libraries into runtime and develop (was the case in py2))
