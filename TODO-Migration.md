@@ -96,3 +96,4 @@ Once Frankfurt is in production
 * [ ] Check and cleanup docker user and permissions (start root process as geodata ?)
 * [ ] Rename Makefile.frankfurt
 * [ ] remove templates/info.json.mako (as static/info.json is being rendered differently)
+* [ ] remove python2 support from makos. F.ex. on kgs.mako
