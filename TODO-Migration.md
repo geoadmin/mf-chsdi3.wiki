@@ -8,11 +8,11 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [x] Replace dev, int and prod.env thought local.env (other vars are set by docker-compose and k8s) (#3896)
 * [x] Keep docker-compose.yaml or use only docker run? If no, templates generation cleanup (#3905)
 * [x] Remove the proxy stuff in the apache conf (no proxy, the app is served though `mod_wsgi`apache module) (#3897 )
-* [ ] Secrets: pgpass and pgsuer, opentrans_api_key in gopass/summon (https://jira.swisstopo.ch/browse/BGDIINF_SB-2414)
+* [x] Secrets: pgpass and pgsuer, opentrans_api_key in gopass/summon (https://jira.swisstopo.ch/browse/BGDIINF_SB-2414)
 * [x] Port cleanup SERVER_PORT vs APACHE_PORT (https://jira.swisstopo.ch/browse/BGDIINF_SB-2415)
 * [x] Use `requirements_py3.txt` to install dependencies within the docker image, instead of `make setup` (https://jira.swisstopo.ch/browse/BGDIINF_SB-2416)  (#3917)
 * [x] Check, which envsubsts are needed in `docker-entrypoint.sh` and the `environ` target of `Makefile.frankfurt`. Could some be cleaned-up? (https://jira.swisstopo.ch/browse/BGDIINF_SB-2417)
-* [ ] Clean-up the env var list in `.env.default` and set the according list of env vars per staging in the k8s repository (https://jira.swisstopo.ch/browse/BGDIINF_SB-2418)
+* [x] Clean-up the env var list in `.env.default` and set the according list of env vars per staging in the k8s repository (https://jira.swisstopo.ch/browse/BGDIINF_SB-2418)
 * [x] Various log handler in the Pylons settings (`base.ini`, `local.ini`, etc) files: still make sense?
 * [ ] Python test files (nose) still using development.ini (hardcoded). (https://jira.swisstopo.ch/browse/BGDIINF_SB-2428)
 * [ ] For now using tests from `Makefile` in the CI, we should use at some point `Makefile.frankfurt` when a all test passe (https://jira.swisstopo.ch/browse/BGDIINF_SB-2427)
@@ -98,3 +98,4 @@ Once Frankfurt is in production
 * [ ] remove templates/info.json.mako (as static/info.json is being rendered differently)
 * [ ] remove python2 support from makos. F.ex. on kgs.mako, zeitreihe.mako, statistikwasserkraftanlagen.mako, lubis.mako, lubis_terra.mako, lubis_schraegaufnahme.mako (generall searching for `#python2/3`)
 * [ ] We should try to use the same python lib for all download. Currently we have `http2`, the stand `urllib` and `requests`. First we will have to define a _best-practice_ and then hamonise the makos based on this.
+* [ ] Check if the KML related code is still needed, and, if not, remove it (https://jira.swisstopo.ch/browse/BGDIINF_SB-2456)
