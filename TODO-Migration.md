@@ -97,3 +97,4 @@ Once Frankfurt is in production
 * [ ] Rename Makefile.frankfurt
 * [ ] remove templates/info.json.mako (as static/info.json is being rendered differently)
 * [ ] remove python2 support from makos. F.ex. on kgs.mako, zeitreihe.mako, statistikwasserkraftanlagen.mako, lubis.mako, lubis_terra.mako, lubis_schraegaufnahme.mako (generall searching for `#python2/3`)
+* [ ] We should try to use the same python lib for all download. Currently we have `http2`, the stand `urllib` and `requests`. First we will have to define a _best-practice_ and then hamonise the makos based on this.
