@@ -67,8 +67,9 @@ https://sys-api3.dev.bgdi.ch/rest/services/api/SearchServer?features=ch.bfs.geba
 ### Check for production
 
 
-* [ ] Check logging in Kibana
-* [ ] JSON logs (or later)
+* [x] Check logging in Kibana
+* [-] JSON logs (or later)
+ * JSON logs with Apache not viable, see https://jira.swisstopo.ch/browse/BGDIINF_SB-2459, ticket might be reopened if move from apache to gunicorn
 * [ ] Load tests
 * [ ] Performance tests
 * [ ] Monitoring
@@ -89,6 +90,7 @@ Once Frankfurt is in production
 * [ ] Upgrade python3 version to 3.9 (currently 3.7). Both for local development and within docker image
 * [ ] remove the guard- target (ltshb: which guard target ? I would keep them)
 * [ ] Check if apache is still needed or can be removed/replaced by gunicorn, if not removed then cleanup and simplify the apache config
+ * [ ] If moved to gunicorn reopened https://jira.swisstopo.ch/browse/BGDIINF_SB-2459
 * [ ] Remove wmts capabilities and tests(https://jira.swisstopo.ch/browse/BGDIINF_SB-1825)
 * [ ] Remove service-search and tests
 * [ ] Migrate wmts and wms e2e tests
