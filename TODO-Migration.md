@@ -68,7 +68,7 @@ https://sys-api3.dev.bgdi.ch/rest/services/api/SearchServer?features=ch.bfs.geba
 
 
 * [x] Check logging in Kibana
-* [-] JSON logs (or later)
+* [x] JSON logs (or later)
  * JSON logs with Apache not viable, see https://jira.swisstopo.ch/browse/BGDIINF_SB-2459, ticket might be reopened if move from apache to gunicorn
 * [ ] Load tests
 * [ ] Performance tests
