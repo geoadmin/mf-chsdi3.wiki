@@ -83,19 +83,19 @@ https://sys-api3.dev.bgdi.ch/rest/services/api/SearchServer?features=ch.bfs.geba
 Once Frankfurt is in production
 
 * [ ] Remove all deployment scripts of Ireland. (https://jira.swisstopo.ch/browse/BGDIINF_SB-2454)
-* [ ] Upgrade python libraries once support for py2 is dead
+* [ ] Upgrade python libraries once support for py2 is dead (https://jira.swisstopo.ch/browse/BGDIINF_SB-2496)
 * [ ] For the docker image to be built quickier don't package the application with setup.cfg and setup.py. Note this can/should be done together with pipenv.
 * [ ] Use `pipenv`, `yapf`, `pipfile`, etc. (split python libraries into runtime and develop (was the case in py2))
-* [ ] Use nose2 instead of nosetests
-* [ ] Upgrade python3 version to 3.9 (currently 3.7). Both for local development and within docker image
+* [ ] Use nose2 instead of nosetests (https://jira.swisstopo.ch/browse/BGDIINF_SB-2497)
+* [ ] Upgrade python3 version to 3.9 (currently 3.7). Both for local development and within docker image (https://jira.swisstopo.ch/browse/BGDIINF_SB-2498)
 * [ ] remove the guard- target (ltshb: which guard target ? I would keep them)
-* [ ] Check if apache is still needed or can be removed/replaced by gunicorn, if not removed then cleanup and simplify the apache config
- * [ ] If moved to gunicorn reopened https://jira.swisstopo.ch/browse/BGDIINF_SB-2459
+* [ ] Check if apache is still needed or can be removed/replaced by gunicorn, if not removed then cleanup and simplify the apache config (https://jira.swisstopo.ch/browse/BGDIINF_SB-2486)
+* [ ] If moved to gunicorn reopened https://jira.swisstopo.ch/browse/BGDIINF_SB-2459
 * [ ] Remove wmts capabilities and tests(https://jira.swisstopo.ch/browse/BGDIINF_SB-1825)
 * [ ] Remove service-search and tests
 * [ ] Migrate wmts and wms e2e tests
 * [ ] Migrate all e2e/intergration tests into infra-e2e-tests
-* [ ] Check and cleanup docker user and permissions (start root process as geodata ?)
+* [ ] Check and cleanup docker user and permissions (start root process as geodata ?) (https://jira.swisstopo.ch/browse/BGDIINF_SB-2471)
 * [ ] Rename Makefile.frankfurt
 * [ ] remove templates/info.json.mako (as static/info.json is being rendered differently)
 * [ ] remove python2 support from makos. F.ex. on kgs.mako, zeitreihe.mako, statistikwasserkraftanlagen.mako, lubis.mako, lubis_terra.mako, lubis_schraegaufnahme.mako (generall searching for `#python2/3`)
