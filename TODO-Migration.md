@@ -85,7 +85,7 @@ Once Frankfurt is in production
 * [ ] Remove all deployment scripts of Ireland. (https://jira.swisstopo.ch/browse/BGDIINF_SB-2454)
 * [ ] Upgrade python libraries once support for py2 is dead (https://jira.swisstopo.ch/browse/BGDIINF_SB-2496)
 * [ ] For the docker image to be built quickier don't package the application with setup.cfg and setup.py. Note this can/should be done together with pipenv.
-* [ ] Use `pipenv`, `yapf`, `pipfile`, etc. (split python libraries into runtime and develop (was the case in py2))
+* [ ] Use `pipenv`, `yapf`, `pipfile`, etc. (split python libraries into runtime and develop (was the case in py2), https://jira.swisstopo.ch/browse/BGDIINF_SB-2506)
 * [ ] Use nose2 instead of nosetests (https://jira.swisstopo.ch/browse/BGDIINF_SB-2497)
 * [ ] Upgrade python3 version to 3.9 (currently 3.7). Both for local development and within docker image (https://jira.swisstopo.ch/browse/BGDIINF_SB-2498)
 * [ ] remove the guard- target (ltshb: which guard target ? I would keep them)
