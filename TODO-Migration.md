@@ -83,9 +83,9 @@ https://sys-api3.dev.bgdi.ch/rest/services/api/SearchServer?features=ch.bfs.geba
 Once Frankfurt is in production
 
 * [ ] Remove all deployment scripts of Ireland. (https://jira.swisstopo.ch/browse/BGDIINF_SB-2454)
-* [ ] Upgrade python libraries once support for py2 is dead (https://jira.swisstopo.ch/browse/BGDIINF_SB-2496)
-* [ ] For the docker image to be built quickier don't package the application with setup.cfg and setup.py. Note this can/should be done together with pipenv.
-* [ ] Use `pipenv`, `yapf`, `pipfile`, etc. (split python libraries into runtime and develop (was the case in py2), https://jira.swisstopo.ch/browse/BGDIINF_SB-2506)
+* [ ] Remove py2 support (https://jira.swisstopo.ch/browse/BGDIINF_SB-2496)
+* [ ] For the docker image to be built quickier don't package the application with setup.cfg and setup.py. Note this can/should be done together with pipenv (https://jira.swisstopo.ch/browse/BGDIINF_SB-2506).
+* [ ] Use `pipenv`, `yapf`, `pipfile`, etc. (split python libraries into runtime and develop (was the case in py2), https://jira.swisstopo.ch/browse/BGDIINF_SB-2506 and https://jira.swisstopo.ch/browse/BGDIINF_SB-2507)
 * [ ] Use nose2 instead of nosetests (https://jira.swisstopo.ch/browse/BGDIINF_SB-2497)
 * [ ] Upgrade python3 version to 3.9 (currently 3.7). Both for local development and within docker image (https://jira.swisstopo.ch/browse/BGDIINF_SB-2498)
 * [ ] remove the guard- target (ltshb: which guard target ? I would keep them)
@@ -98,7 +98,7 @@ Once Frankfurt is in production
 * [ ] Check and cleanup docker user and permissions (start root process as geodata ?) (https://jira.swisstopo.ch/browse/BGDIINF_SB-2471)
 * [ ] Rename Makefile.frankfurt
 * [ ] remove templates/info.json.mako (as static/info.json is being rendered differently)
-* [ ] remove python2 support from makos. F.ex. on kgs.mako, zeitreihe.mako, statistikwasserkraftanlagen.mako, lubis.mako, lubis_terra.mako, lubis_schraegaufnahme.mako (generall searching for `#python2/3`)
+* [ ] remove python2 support from makos. F.ex. on kgs.mako, zeitreihe.mako, statistikwasserkraftanlagen.mako, lubis.mako, lubis_terra.mako, lubis_schraegaufnahme.mako (generall searching for `#python2/3`) (https://jira.swisstopo.ch/browse/BGDIINF_SB-2496)
 * [ ] We should try to use the same python lib for all download. Currently we have `http2`, the stand `urllib` and `requests`. First we will have to define a _best-practice_ and then hamonise the makos based on this.
 * [ ] Check if the KML related code is still needed, and, if not, remove it (https://jira.swisstopo.ch/browse/BGDIINF_SB-2456)
 * [ ] Re-enable accept-language e2e tests in infra-e2e-tests (search for `TODO: Not working in IRELAND, wait for FRANKFURT migration`)
