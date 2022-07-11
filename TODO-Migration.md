@@ -77,7 +77,7 @@ https://sys-api3.dev.bgdi.ch/rest/services/api/SearchServer?features=ch.bfs.geba
 
 ## Cleanup
 
-* [ ] Write e2e tests
+* [ ] Write e2e tests (https://jira.swisstopo.ch/browse/BGDIINF_SB-2480)
 * [ ] Remove https://github.com/geoadmin/mf-chsdi3/blob/master/tests/e2e/test_varnish.py (no mapproxy anymore)
 
 Once Frankfurt is in production
@@ -101,3 +101,4 @@ Once Frankfurt is in production
 * [ ] remove python2 support from makos. F.ex. on kgs.mako, zeitreihe.mako, statistikwasserkraftanlagen.mako, lubis.mako, lubis_terra.mako, lubis_schraegaufnahme.mako (generall searching for `#python2/3`)
 * [ ] We should try to use the same python lib for all download. Currently we have `http2`, the stand `urllib` and `requests`. First we will have to define a _best-practice_ and then hamonise the makos based on this.
 * [ ] Check if the KML related code is still needed, and, if not, remove it (https://jira.swisstopo.ch/browse/BGDIINF_SB-2456)
+* [ ] Re-enable accept-language e2e tests in infra-e2e-tests (search for `TODO re-enable after migration to frankfurt`)
