@@ -14,12 +14,12 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [x] Check, which envsubsts are needed in `docker-entrypoint.sh` and the `environ` target of `Makefile.frankfurt`. Could some be cleaned-up? (https://jira.swisstopo.ch/browse/BGDIINF_SB-2417)
 * [x] Clean-up the env var list in `.env.default` and set the according list of env vars per staging in the k8s repository (https://jira.swisstopo.ch/browse/BGDIINF_SB-2418)
 * [x] Various log handler in the Pylons settings (`base.ini`, `local.ini`, etc) files: still make sense?
-* [ ] Python test files (nose) still using development.ini (hardcoded). (https://jira.swisstopo.ch/browse/BGDIINF_SB-2428)
-* [ ] For now using tests from `Makefile` in the CI, we should use at some point `Makefile.frankfurt` when a all test passe (https://jira.swisstopo.ch/browse/BGDIINF_SB-2427)
+* [x] Python test files (nose) still using development.ini (hardcoded). (https://jira.swisstopo.ch/browse/BGDIINF_SB-2428)
+* [x] For now using tests from `Makefile` in the CI, we should use at some point `Makefile.frankfurt` when a all test passe (https://jira.swisstopo.ch/browse/BGDIINF_SB-2427)
 * [x] Dockerfile optimisation (layers, caching, etc) (https://jira.swisstopo.ch/browse/BGDIINF_SB-2426)
 * [x] Docker file must use Makefile.frankfurt
 * [x] .git in dockerignore (1.1 GB of history) and git hash version stuff (how to get git hashes in docker when ther is no git repository anymore)(https://github.com/geoadmin/mf-chsdi3/pull/3900)
-* [ ] Fix the failing tests in `Makefile.frankfurt` (https://jira.swisstopo.ch/browse/BGDIINF_SB-2425)
+* [x] Fix the failing tests in `Makefile.frankfurt` (https://jira.swisstopo.ch/browse/BGDIINF_SB-2425)
 * [ ] Check for resources in Frankfurt (S3, `pg-replica`). Wait for now, as the DB is not very much in sync (failing tests)
 * [x] Docker image tag for local build (`make dockerbuild dockerrun`)? Not getting the images from the ECR (https://jira.swisstopo.ch/browse/BGDIINF_SB-2424)
 * [x] This VERSION, DEPLOY_TARGET variable in docker-entrypoint.sh ?? (#3903, #)
@@ -28,7 +28,7 @@ For the docker/eu-central-1/python3 migration, and in the aftermath
 * [x] Compiling CSS (for doc): installing node (#3908)
 * [x] Statics files (doc, rss) (#3904)
 * [x] `make legends`? Still used? (#3912)
-* [ ] Cleanup/clarify `app_version` and `VERSION` (use `GIT_HASH`? What is it for?) (https://jira.swisstopo.ch/browse/BGDIINF_SB-2423)
+* [x] Cleanup/clarify `app_version` and `VERSION` (use `GIT_HASH`? What is it for?) (https://jira.swisstopo.ch/browse/BGDIINF_SB-2423)
 
 
 ### Failing tests
